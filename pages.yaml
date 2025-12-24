@@ -1,7 +1,7 @@
 pages:
 - name: Example - Streamlit
-  url: https://streamlit.io/
-  selector: main
+  url: https://pastebin.com/
+  selector: body
   enabled: true
 - name: Highbond API
   url: https://docs-apis.highbond.com/
