@@ -1,0 +1,29 @@
+pages:
+- name: Example - Streamlit
+  url: https://streamlit.io/
+  selector: main
+  enabled: true
+- name: Highbond API
+  url: https://docs-apis.highbond.com/
+  selector: body
+  enabled: true
+- name: Diligent - ACL19 Release Notes
+  url: https://help.diligentoneplatform.com/helpdocs/analytics-19/en-us/Content/release_notes/release_notes_an.htm
+  selector: body
+  enabled: true
+- name: Diligent - Activity Center Release Notes
+  url: https://help.highbond.com/helpdocs/highbond/en-us/Content/release_notes/release-notes-ac.htm
+  selector: body
+  enabled: true
+- name: Diligent - General Release Notes
+  url: https://help.highbond.com/helpdocs/highbond/en-us/Content/release_notes/release-notes-platform-general.htm
+  selector: body
+  enabled: true
+- name: Diligent - Results & Storyboards Release Notes
+  url: https://help.highbond.com/helpdocs/highbond/en-us/Content/release_notes/release-notes-res-sb.htm
+  selector: body
+  enabled: true
+- name: Diligent - Robots Release Notes
+  url: https://help.highbond.com/helpdocs/highbond/en-us/Content/release_notes/release-notes-robots.htm
+  selector: body
+  enabled: true
